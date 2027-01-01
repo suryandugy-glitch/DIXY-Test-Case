@@ -17,11 +17,12 @@ Requires a JDK 17+ installation.
 javac HelloWorld.java
 java HelloWorld
 
-javac "FourThreads (1).java"
+cp "FourThreads (1).java" FourThreads.java
+javac FourThreads.java
 java FourThreads
 ```
 
-On Windows, run the same commands in PowerShell without the `./` prefix. The checked-in JAR files are reference outputs; rebuild them when the source changes.
+On Windows, use `Copy-Item 'FourThreads (1).java' FourThreads.java` before compiling. The checked-in JAR files are reference outputs; rebuild them when the source changes.
 
 ## Status
 
